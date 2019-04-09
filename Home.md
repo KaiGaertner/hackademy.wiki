@@ -5,6 +5,7 @@ Das Projekt wurde von Kai Gärtner im Rahmen seines Informatikstudiums 2016 bego
 
 ## Hardware
 Als Grundlage des Projekts dient ein Raspberry Pi Modell 3B+ in Kombination mit einer 5MP IR Kamera mit einem Fischaugeobjektiv, da sich dieses besser justieren lässt, als die ursprüngliche Kamera des Raspberry Pi mit fixiertem Fokus. Für die Soundausgabe wird aktuell ein [MIC+ Shield](https://www.raspiaudio.com/raspiaudio-aiy) von Raspiaudio.com verwendet, ein günstigeres, reines AudioShield HifiBerry für analoge Speaker ist aber in Planung.
+[mehr](hardware)
 
 ## Software
 Als Grundlage dient neben einem aktuellen Raspbian mit konfiguriertem Python 3, das OCR-Framework Tesseract, sowie die Text2Speech-Engine [PicoTTS](https://packages.debian.org/jessie/sound/libttspico-utils).
