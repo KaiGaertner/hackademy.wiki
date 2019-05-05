@@ -14,12 +14,13 @@ note IP-Address after reboot for remote login
 
 # make upgarde
 `sudo apt-get update && sudo apt-get dist-upgrade`
-# install git
+# install git, checkout & change branch
 `sudo apt-get install git`
-# checkout git
+
 `git clone https://github.com/KaiGaertner/hackademy.git`
-# change branch
+
 `git checkout reactive`
+
 # install dependencies
 `sh install.sh`
 
