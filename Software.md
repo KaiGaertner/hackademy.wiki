@@ -22,8 +22,7 @@ note IP-Address after reboot for remote login
 # install dependencies
 `sh install.sh`
 
-# install picoTTS
-# https://davidjmurray.org/pico-tts-engine-on-raspberry-pi/
+# install picoTTS (see also the following [HowTo](https://davidjmurray.org/pico-tts-engine-on-raspberry-pi/) )
 `sudo nano /etc/apt/sources.list`
 # uncomment the deb-src entry
 `sudo apt-get update`
